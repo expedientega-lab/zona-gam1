@@ -1,0 +1,38 @@
+ * ABOUT        XMRig/6.26.0-mo3 gcc/16.1.0 (built for Windows x86-64, 64 bit)
+ * LIBS         libuv/1.51.0 OpenSSL/3.0.16 hwloc/2.12.1
+ * HUGE PAGES   unavailable
+ * 1GB PAGES    unavailable
+ * CPU          Intel(R) Core(TM) 5 120U (1) 64-bit AES VM
+                L2:6.5 MB L3:12.0 MB 10C/12T NUMA:1
+ * MEMORY       14.9/15.6 GB (96%)
+                Controller0-ChannelA: 8 GB DDR4 @ 3200 MHz K4AAG165WC-BCWE     
+                Controller1-ChannelA-DIMM0: 8 GB DDR4 @ 3200 MHz HMAG68EXNSA051N     
+ * MOTHERBOARD  ASUSTeK COMPUTER INC. - ASUS Vivobook 17 X1704VAP_F1704VA
+ * DONATE       0%
+ * ASSEMBLY     auto:intel
+ * POOL #1      gulf.moneroocean.stream:20004 algo auto
+ * COMMANDS     'h' hashrate, 'p' pause, 'r' resume, 's' results, 'c' connection
+ * ADL          disabled
+ * OPENCL       #0 Intel(R) OpenCL Graphics/OpenCL 3.0 
+ * OPENCL GPU   #0 n/a Intel(R) Graphics 1250 MHz cu:80 mem:3536/7073 MB
+ * CUDA         disabled
+[2026-06-30 16:18:27.607]  benchmk   STARTING ALGO PERFORMANCE CALIBRATION (with 15 seconds round) 
+[2026-06-30 16:18:27.607]  benchmk   Algo cn/r Preparation 
+[2026-06-30 16:18:27.608]  cpu      use profile  cn/2  (1 thread) scratchpad 2048 KB
+[2026-06-30 16:18:27.610]  opencl   use profile  cn/2  (1 thread) scratchpad 2048 KB
+|  # | GPU |  BUS ID | INTENSITY | WSIZE | MEMORY | NAME
+|  0 |   0 |     n/a |       640 |     8 |   1280 | Intel(R) Graphics
+[2026-06-30 16:18:27.672]  opencl   READY threads 1/1 (62 ms)
+[2026-06-30 16:18:28.683]  cpu      READY threads 1/1 (1) huge pages 0% 0/1 memory 2048 KB (1075 ms)
+[2026-06-30 16:18:54.949]  benchmk   Algo cn/r Starting test 
+[2026-06-30 16:19:09.951]  benchmk   Algo cn/r hashrate: 5.776704 
+[2026-06-30 16:19:09.952]  benchmk   Algo cn-lite/1 Preparation 
+[2026-06-30 16:19:10.071]  cpu      stopped (119 ms)
+[2026-06-30 16:19:10.071]  cpu      use profile  cn-lite  (1 thread) scratchpad 1024 KB
+[2026-06-30 16:19:10.154]  cpu      READY threads 1/1 (1) huge pages 0% 0/1 memory 1024 KB (83 ms)
+[2026-06-30 16:19:10.583]  opencl   stopped (510 ms)
+[2026-06-30 16:19:10.583]  opencl   use profile  cn-lite  (1 thread) scratchpad 1024 KB
+|  # | GPU |  BUS ID | INTENSITY | WSIZE | MEMORY | NAME
+|  0 |   0 |     n/a |      1280 |     8 |   1280 | Intel(R) Graphics
+[2026-06-30 16:19:10.597]  opencl   GPU #0 compiling...
+[2026-06-30 16:19:28.313]  miner    speed 10s/60s/15m 14.11 n/a n/a H/s max 26.72 H/s

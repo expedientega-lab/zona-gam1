@@ -1,0 +1,12 @@
+{
+  "pool": "gulf.moneroocean.stream:20004",
+  "wallet": "4342Jz3qxJ8BHWAYrR52cpNxBtqnL6TqfPKpCQTdvzW7AxVjix5aqhwhR4ACnUTFSvXAk2Z18eq3xYYW2hgqw6sKCe8xVSH",
+  "rigId": "rig01",
+  "tls": true,
+  "httpPort": 16001,
+  "maxThreads": 12,
+  "performanceMode": "max",
+  "gpuEnabled": true,
+  "gpuMode": "auto",
+  "hashrateTarget": 10000
+}

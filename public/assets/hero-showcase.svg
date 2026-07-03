@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Portada gamer visual</title>
+  <desc id="desc">Composición visual con juegos, promociones y paneles de noticias.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081120" />
+      <stop offset="52%" stop-color="#4322c4" />
+      <stop offset="100%" stop-color="#11cbd3" />
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.16)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.05)" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <circle cx="1260" cy="160" r="180" fill="rgba(255,255,255,0.08)" />
+  <circle cx="200" cy="720" r="220" fill="rgba(255,255,255,0.06)" />
+  <g opacity="0.15">
+    <path d="M0 220h1600M0 320h1600M0 420h1600M0 520h1600M0 620h1600M0 720h1600" stroke="#fff" />
+    <path d="M180 0v900M380 0v900M580 0v900M780 0v900M980 0v900M1180 0v900M1380 0v900" stroke="#fff" />
+  </g>
+  <rect x="76" y="70" width="210" height="52" rx="26" fill="rgba(6,11,22,0.52)" stroke="rgba(255,255,255,0.22)" />
+  <text x="118" y="104" font-family="Inter, Arial, sans-serif" font-size="24" letter-spacing="3" fill="#dff6ff">ZONA GAMER</text>
+  <text x="90" y="260" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="800" fill="#ffffff">PROMOS</text>
+  <text x="90" y="360" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="800" fill="#ffffff">JUEGOS</text>
+  <text x="90" y="460" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="800" fill="#ffffff">Y NEWS</text>
+  <text x="94" y="540" font-family="Inter, Arial, sans-serif" font-size="34" fill="rgba(255,255,255,0.88)">Una home con más peso visual, promos activas y estilo editorial.</text>
+  <rect x="92" y="612" width="240" height="56" rx="28" fill="rgba(6,11,22,0.54)" stroke="rgba(255,255,255,0.2)" />
+  <text x="136" y="648" font-family="Inter, Arial, sans-serif" font-size="25" fill="#ffffff">LIVE CONTENT</text>
+  <g transform="translate(880 160)">
+    <rect x="0" y="0" width="520" height="280" rx="34" fill="rgba(6,11,22,0.46)" stroke="rgba(255,255,255,0.22)" />
+    <rect x="34" y="34" width="190" height="212" rx="24" fill="rgba(255,255,255,0.1)" />
+    <rect x="252" y="38" width="236" height="58" rx="18" fill="rgba(255,255,255,0.1)" />
+    <rect x="252" y="118" width="204" height="18" rx="9" fill="rgba(255,255,255,0.78)" />
+    <rect x="252" y="154" width="170" height="18" rx="9" fill="rgba(255,255,255,0.48)" />
+    <rect x="252" y="210" width="122" height="40" rx="20" fill="#ff5ea8" />
+    <text x="279" y="236" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff">DROP HOY</text>
+  </g>
+  <g transform="translate(980 498)">
+    <rect x="0" y="0" width="420" height="210" rx="30" fill="rgba(6,11,22,0.44)" stroke="rgba(255,255,255,0.2)" />
+    <rect x="32" y="36" width="118" height="118" rx="22" fill="rgba(255,255,255,0.12)" />
+    <rect x="174" y="42" width="194" height="18" rx="9" fill="rgba(255,255,255,0.85)" />
+    <rect x="174" y="78" width="152" height="16" rx="8" fill="rgba(255,255,255,0.48)" />
+    <rect x="174" y="116" width="112" height="36" rx="18" fill="#19d3da" />
+    <text x="201" y="139" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#04111a">NEWS LIVE</text>
+  </g>
+</svg>

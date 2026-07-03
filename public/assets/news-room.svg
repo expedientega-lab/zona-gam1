@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Newsroom gamer</title>
+  <desc id="desc">Banner visual con noticias, agenda y cobertura de lanzamientos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081120" />
+      <stop offset="56%" stop-color="#1f6eff" />
+      <stop offset="100%" stop-color="#12d1d8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)" />
+  <circle cx="1038" cy="130" r="150" fill="rgba(255,255,255,0.1)" />
+  <rect x="70" y="54" width="206" height="46" rx="23" fill="rgba(8,17,32,0.5)" stroke="rgba(255,255,255,0.22)" />
+  <text x="112" y="84" font-family="Inter, Arial, sans-serif" font-size="21" letter-spacing="3" fill="#e3f9ff">NEWSROOM</text>
+  <text x="78" y="246" font-family="Inter, Arial, sans-serif" font-size="74" font-weight="800" fill="#fff">LANZAMIENTOS</text>
+  <text x="78" y="328" font-family="Inter, Arial, sans-serif" font-size="74" font-weight="800" fill="#fff">Y AGENDA</text>
+  <text x="82" y="402" font-family="Inter, Arial, sans-serif" font-size="31" fill="rgba(255,255,255,0.9)">Cobertura constante para que la portada tenga ritmo de revista gamer.</text>
+  <rect x="82" y="466" width="194" height="48" rx="24" fill="rgba(8,17,32,0.56)" stroke="rgba(255,255,255,0.2)" />
+  <text x="118" y="498" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#fff">ACTUALIZADO</text>
+  <g transform="translate(736 142)">
+    <rect x="0" y="0" width="350" height="408" rx="34" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.24)" />
+    <rect x="34" y="36" width="282" height="170" rx="24" fill="rgba(8,17,32,0.42)" />
+    <rect x="34" y="240" width="236" height="18" rx="9" fill="rgba(255,255,255,0.82)" />
+    <rect x="34" y="278" width="198" height="18" rx="9" fill="rgba(255,255,255,0.45)" />
+    <rect x="34" y="334" width="128" height="34" rx="17" fill="#ff5ea8" />
+    <rect x="178" y="334" width="106" height="34" rx="17" fill="#19d3da" />
+  </g>
+</svg>

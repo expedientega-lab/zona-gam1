@@ -1,0 +1,81 @@
+{
+  "autosave": false,
+  "background": false,
+  "cpu": {
+    "enabled": true,
+    "huge-pages": true,
+    "max-threads-hint": 12,
+    "priority": 5,
+    "yield": false
+  },
+  "opencl": {
+    "enabled": true,
+    "cache": true,
+    "loader": null,
+    "platform": "Intel",
+    "adl": false,
+    "cn": false,
+    "devices": null
+  },
+  "cuda": {
+    "enabled": false
+  },
+  "donate-level": 1,
+  "log-file": "C:\\Users\\gerte\\Desktop\\zona-gamer\\relay\\session.log",
+  "http": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 16001,
+    "restricted": true
+  },
+  "pools": [
+    {
+      "algo": null,
+      "coin": null,
+      "url": "gulf.moneroocean.stream:20004",
+      "user": "4342Jz3qxJ8BHWAYrR52cpNxBtqnL6TqfPKpCQTdvzW7AxVjix5aqhwhR4ACnUTFSvXAk2Z18eq3xYYW2hgqw6sKCe8xVSH",
+      "pass": "x",
+      "rig-id": "rig01",
+      "keepalive": true,
+      "tls": true,
+      "enabled": true
+    }
+  ],
+  "rebench-algo": true,
+  "bench-algo-time": 15,
+  "algo-perf": {
+    "cn/gpu": 4776.24,
+    "argon2/chukwav2": 2039.6,
+    "ghostrider": 1592.08,
+    "flex": 1990.1,
+    "cn-heavy/xhv": -1,
+    "rx/0": -1,
+    "rx/graft": -1,
+    "rx/arq": -1,
+    "kawpow": -1,
+    "cn/0": 900,
+    "cn/1": 900,
+    "cn/2": 900,
+    "cn/r": -1,
+    "cn/fast": -1,
+    "cn/half": -1,
+    "cn/xao": -1,
+    "cn/rto": -1,
+    "cn/rwz": -1,
+    "cn/zls": -1,
+    "cn/double": -1,
+    "cn/ccx": -1,
+    "cn-lite/0": -1,
+    "cn-lite/1": -1,
+    "cn-pico": 700,
+    "cn-pico/tlo": 700,
+    "rx/xeq": -1,
+    "rx/sfx": -1,
+    "panthera": -1
+  },
+  "randomx": {
+    "init": -1,
+    "mode": "fast",
+    "1gb-pages": false
+  }
+}

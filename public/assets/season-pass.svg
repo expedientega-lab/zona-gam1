@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Temporada gamer</title>
+  <desc id="desc">Banner visual con pase de temporada, experiencia doble y eventos especiales.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06111b" />
+      <stop offset="50%" stop-color="#154ff8" />
+      <stop offset="100%" stop-color="#13d2bf" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)" />
+  <circle cx="1040" cy="126" r="140" fill="rgba(255,255,255,0.1)" />
+  <rect x="70" y="54" width="220" height="46" rx="23" fill="rgba(7,17,27,0.5)" stroke="rgba(255,255,255,0.22)" />
+  <text x="112" y="83" font-family="Inter, Arial, sans-serif" font-size="21" letter-spacing="3" fill="#eaffff">SEASON LIVE</text>
+  <text x="76" y="248" font-family="Inter, Arial, sans-serif" font-size="74" font-weight="800" fill="#fff">PASE</text>
+  <text x="76" y="330" font-family="Inter, Arial, sans-serif" font-size="74" font-weight="800" fill="#fff">ACTIVO</text>
+  <text x="80" y="404" font-family="Inter, Arial, sans-serif" font-size="31" fill="rgba(255,255,255,0.9)">XP doble, desafíos diarios y eventos para mantener la home encendida.</text>
+  <rect x="80" y="468" width="156" height="48" rx="24" fill="rgba(7,17,27,0.56)" stroke="rgba(255,255,255,0.2)" />
+  <text x="120" y="500" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#fff">XP x2</text>
+  <g transform="translate(740 128)">
+    <rect x="0" y="0" width="338" height="420" rx="34" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.24)" />
+    <rect x="36" y="34" width="266" height="74" rx="22" fill="rgba(255,255,255,0.1)" />
+    <rect x="36" y="138" width="266" height="132" rx="28" fill="rgba(6,17,27,0.42)" />
+    <rect x="36" y="302" width="170" height="18" rx="9" fill="rgba(255,255,255,0.8)" />
+    <rect x="36" y="340" width="128" height="18" rx="9" fill="rgba(255,255,255,0.42)" />
+    <rect x="36" y="376" width="134" height="32" rx="16" fill="#ffd166" />
+  </g>
+</svg>

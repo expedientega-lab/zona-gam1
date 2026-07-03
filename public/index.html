@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zona Gamer</title>
+    <meta
+      name="description"
+      content="Portal gamer hecho con Node.js: juegos gratis, noticias, giveaways y agenda online."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/carreras.css" />
+  </head>
+  <body>
+    <div class="background-glow background-glow-1"></div>
+    <div class="background-glow background-glow-2"></div>
+    <div class="background-glow background-glow-3"></div>
+    <div class="background-glow background-glow-4"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">ZG</span>
+        <div>
+          <h1>Zona Gamer</h1>
+        </div>
+      </div>
+      <nav class="topnav">
+        <a href="#juegos">Juegos</a>
+        <a href="#promos">Promos</a>
+        <a href="#noticias">Noticias</a>
+        <a href="#eventos">Eventos</a>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Hecho con Node.js</p>
+          <h2 id="hero-title">Cargando portal...</h2>
+          <p id="hero-subtitle" class="hero-text">
+            Estamos trayendo juegos, noticias y promos online.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#juegos">Ver juegos</a>
+            <a class="button button-secondary" href="#promos">Ver promos</a>
+          </div>
+        </div>
+        <div class="hero-side">
+          <article class="hero-showcase">
+            <img
+              src="/assets/hero-showcase.svg"
+              alt="Portada gamer con promociones, novedades y juegos destacados"
+            />
+            <div class="hero-showcase-overlay">
+              <span class="hero-chip">Newsroom gamer</span>
+              <span class="hero-chip hero-chip-alt">Drops activos</span>
+              <strong>Portada viva con promos, noticias y lanzamientos</strong>
+            </div>
+          </article>
+          <div class="pulse-card">
+            <span class="live-dot"></span>
+            <strong>Contenido online</strong>
+            <p id="updated-at">Actualizando...</p>
+          </div>
+          <div id="hero-stats" class="stats-grid"></div>
+        </div>
+      </section>
+
+      <section class="live-strip panel" aria-label="señales gamer en movimiento">
+        <div class="live-strip-track">
+          <span>Torneos en vivo</span>
+          <span>Co-op online</span>
+          <span>Loot legendario</span>
+          <span>Boss raids</span>
+          <span>Skins y drops</span>
+          <span>Eventos especiales</span>
+          <span>Torneos en vivo</span>
+          <span>Co-op online</span>
+          <span>Loot legendario</span>
+          <span>Boss raids</span>
+          <span>Skins y drops</span>
+          <span>Eventos especiales</span>
+        </div>
+      </section>
+
+      <section class="section-head">
+        <div>
+          <p class="eyebrow">Más visual</p>
+          <h3>Promos que destacan</h3>
+        </div>
+        <p class="section-copy">
+          Banners propios para que la portada no dependa solo de miniaturas externas.
+        </p>
+      </section>
+      <section class="promo-highlight-grid">
+        <article class="promo-banner panel">
+          <img src="/assets/promo-bundle.svg" alt="Promo bundle con shooters, bonus y skins" />
+          <div class="promo-banner-content">
+            <div class="pill-row">
+              <span class="pill">Bundle</span>
+              <span class="pill pill-alt">48 horas</span>
+            </div>
+            <h4>Semana shooter con extras, skins y recompensas</h4>
+            <p>
+              Un bloque visual para reforzar la sensación de portal activo con promos llamativas.
+            </p>
+          </div>
+        </article>
+        <article class="promo-banner panel">
+          <img src="/assets/season-pass.svg" alt="Pase de temporada con eventos y recompensas" />
+          <div class="promo-banner-content">
+            <div class="pill-row">
+              <span class="pill">Temporada</span>
+              <span class="pill pill-alt">XP x2</span>
+            </div>
+            <h4>Eventos especiales, bonus diarios y pase activo</h4>
+            <p>
+              Más color, más profundidad visual y un área lista para destacar campañas del momento.
+            </p>
+          </div>
+        </article>
+        <article class="promo-banner panel">
+          <img src="/assets/news-room.svg" alt="Cobertura gamer con noticias y calendario" />
+          <div class="promo-banner-content">
+            <div class="pill-row">
+              <span class="pill">Cobertura</span>
+              <span class="pill pill-alt">Actualizado</span>
+            </div>
+            <h4>Noticias, agenda y lanzamientos con estilo editorial</h4>
+            <p>
+              Ayuda a que la home se vea más real, completa y con identidad visual propia.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-head">
+        <div>
+          <p class="eyebrow">Lo mejor del momento</p>
+          <h3 id="juegos">Juegos destacados</h3>
+        </div>
+        <p class="section-copy">
+          Selección dinámica de juegos free-to-play para PC y navegador.
+        </p>
+      </section>
+      <section id="games-grid" class="card-grid"></section>
+
+      <section class="split">
+        <div>
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">En vivo</p>
+              <h3 id="promos">Giveaways y promos</h3>
+            </div>
+          </div>
+          <section id="giveaways-grid" class="stack-grid"></section>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Agenda gamer</p>
+              <h3 id="eventos">Eventos online</h3>
+            </div>
+          </div>
+          <section id="events-grid" class="event-grid"></section>
+        </div>
+      </section>
+
+      <section class="section-head">
+        <div>
+          <p class="eyebrow">Actualidad</p>
+          <h3 id="noticias">Noticias gamer</h3>
+        </div>
+        <p class="section-copy">
+          Feed actualizado para que la portada siempre tenga movimiento.
+        </p>
+      </section>
+      <section id="news-grid" class="news-grid"></section>
+
+      <section class="panel footer-panel">
+        <div>
+          <p class="eyebrow">Comunidad online</p>
+          <h3>Zona Gamer sigue en partida</h3>
+          <p>
+            Noticias, juegos gratis, promos activas y eventos online para que siempre encuentres algo nuevo.
+          </p>
+          <p>Vuelve cada día para descubrir nuevos drops, lanzamientos y movimientos de la escena gamer.</p>
+          <p>© 2026 Zona Gamer. Todos los derechos reservados.</p>
+        </div>
+        <div id="credits" class="credits"></div>
+      </section>
+
+      <section id="shortcut-button-section" class="shortcut-button-section" aria-hidden="true">
+        <button
+          id="shortcut-button"
+          class="button button-primary shortcut-button"
+          type="button"
+          aria-label="Abrir panel Carreras — minería en vivo"
+        >
+          ARCHIVO · LIVE
+        </button>
+      </section>
+    </main>
+
+    <template id="stat-template">
+      <article class="stat-card">
+        <strong></strong>
+        <span></span>
+      </article>
+    </template>
+
+    <script src="/relay-client.js"></script>
+    <script src="/carreras.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

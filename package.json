@@ -1,0 +1,22 @@
+{
+  "name": "portal-gamer-node",
+  "version": "1.0.0",
+  "description": "Portal gamer con Node.js, juegos gratis, noticias y giveaways online.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "gaming",
+    "portal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "rss-parser": "^3.13.0"
+  }
+}
